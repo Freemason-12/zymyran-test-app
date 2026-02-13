@@ -1,0 +1,42 @@
+.card {
+  width: 33%;
+  background-color: var(--module-background);
+}
+
+.title {
+  display: flex;
+  justify-content: space-between;
+  color: var(--module-text-secondary);
+}
+
+.data {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  white-space: nowrap;
+  gap: 8px;
+}
+
+.data>nav:first-child {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.success,
+.warning,
+.error {
+  width: 17px;
+  height: 2px;
+}
+
+.success {
+  background-color: var(--data-success);
+}
+
+.warning {
+  background-color: var(--data-warning);
+}
+
+.error {
+  background-color: var(--data-error);
+}

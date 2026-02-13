@@ -1,0 +1,50 @@
+.top_bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--layout-background);
+  border-bottom: 1px solid var(--layout-border);
+  height: 47px;
+  padding: 5px 24px;
+  box-sizing: border-box;
+  font-family: 'Inter Tight';
+}
+
+.top_bar svg {
+  width: 20px;
+  height: 20px;
+}
+
+.toggle_sidebar {
+  height: 36px;
+  width: 36px;
+  padding: 8px;
+}
+
+.search_input {
+  width: 320px;
+  border-radius: 16px;
+  background-color: var(--layout-search-field);
+  color: var(--layout-search-field-text);
+}
+
+.search_input svg {
+  color: #aab4bc;
+}
+
+.profile {
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.profile_dropdown_button_content {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.profile_dropdown_button_content img {
+  border-radius: 50%;
+}

@@ -1,0 +1,19 @@
+.title {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.dropdown {
+  font-size: 12px;
+  color: var(--module-text-secondary);
+}
+
+.dropdown>div:last-of-type {
+  background-color: var(--module-background);
+  width: 1rem;
+  height: 1rem;
+  text-align: center;
+  vertical-align: top;
+  font-size: 12px;
+  border-radius: 50%;
+}

@@ -1,0 +1,21 @@
+.byRevenue,
+.bySold {
+  display: flex;
+  gap: 4px;
+}
+
+.bySold {
+  flex-direction: row-reverse;
+}
+
+.byRevenue>div:first-child,
+.bySold>div:first-child {
+  font-size: 1rem;
+  color: var(--data-success);
+}
+
+.dataTitle {
+  color: var(--dark-theme-text-secondary);
+  text-align: right;
+  font-size: 12px;
+}

@@ -1,0 +1,29 @@
+.title {
+  line-height: 24px;
+  color: var(--dark-theme-text-secondary);
+}
+
+.revenue {
+  font-size: 32px;
+  font-weight: 500;
+  margin-top: 12px;
+  line-height: 32px;
+}
+
+.comparison {
+  line-height: 18px;
+  color: var(--dark-theme-text-secondary);
+}
+
+.progress {
+  margin-top: 1rem;
+}
+
+.progressMarkers {
+  display: flex;
+  justify-content: space-between;
+}
+
+.progressMarkers span {
+  width: max-content;
+}

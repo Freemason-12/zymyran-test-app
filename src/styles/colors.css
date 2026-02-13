@@ -1,0 +1,18 @@
+:root {
+  --layout-background: #2e2e30;
+  --layout-font: #f5f4f3;
+  --layout-border: #424244;
+  --layout-search-field: rgba(162, 160, 162, 0.18);
+  --layout-search-field-text: #aab4bc;
+  --dark-theme-text-secondary: #aab4bc;
+
+  --module-text: #3b3f44;
+  --module-text-emphasized: #121212;
+  --module-text-secondary: #808a93;
+  --module-background: #f6f6f6;
+
+  --data-success: #34c759;
+  --data-info: #5856d6;
+  --data-warning: #ffcc00;
+  --data-error: #ff3b30;
+}

@@ -1,0 +1,6 @@
+export * from './categories.ts'
+export * from './channels.ts'
+export * from './cities.ts'
+export * from './clients.ts'
+export * from './managers.ts'
+export * from './products.ts'

@@ -1,0 +1,11 @@
+.header {
+  font-family: 'Inter Tight';
+  font-weight: 500;
+  margin: 0px;
+  color: var(--module-text);
+}
+
+.analytics {
+  width: 100%;
+  height: 100%;
+}

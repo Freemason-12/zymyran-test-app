@@ -1,0 +1,47 @@
+.cardContainer {
+  display: flex;
+  overflow: hidden;
+  white-space: nowrap;
+  scroll-behavior: smooth;
+}
+
+.card {
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.cardSection>nav {
+  color: var(--dark-theme-text-secondary);
+}
+
+.cardData {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cardData>nav:first-child {
+  font-size: 1rem;
+}
+
+.cardData>nav:last-child {
+  text-align: right;
+}
+
+.readyData {
+  color: var(--data-success);
+}
+
+.infoData {
+  color: var(--data-info);
+}
+
+.arrowButtons {
+  margin-top: 12px;
+}
+
+.arrowButtons button {
+  width: 24px;
+  border-radius: 6px;
+  color: var(--module-text-secondary)
+}
